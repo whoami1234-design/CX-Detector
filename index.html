@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CX Detector: Android Root Detection and Device Integrity App</title>
+<meta name="description" content="CX Detector is an Android app that inspects root indicators, boot integrity, system configuration and runtime modification frameworks, with clear results.">
+<link rel="canonical" href="https://whoami1234-design.github.io/CX-Detector/">
+<!-- Tempel meta tag verifikasi Google Search Console di bawah baris ini -->
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="CX Detector: Android Root Detection App">
+<meta property="og:description" content="Inspect root, boot, system and runtime signals on Android.">
+<meta property="og:url" content="https://whoami1234-design.github.io/CX-Detector/">
+<meta property="og:image" content="https://whoami1234-design.github.io/CX-Detector/assets/cx-detector-mark.png">
+<link rel="icon" href="assets/cx-detector-mark.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CX Detector","operatingSystem":"Android","applicationCategory":"SecurityApplication","description":"Android security and device integrity inspection tool.","url":"https://whoami1234-design.github.io/CX-Detector/","sameAs":"https://github.com/whoami1234-design/CX-Detector"}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f9;--ink:#15212e;--mut:#52616f;--line:#cdd6de;--link:#0b5cad;--pass:#177245;--found:#b3261e;--warn:#8a5a00;--na:#5f6b76}
+@media (prefers-color-scheme:dark){:root{--bg:#101a24;--ink:#e6edf3;--mut:#a2b1bf;--line:#2b3b4a;--link:#7cbcff;--pass:#5fd39a;--found:#ff8a80;--warn:#f0bd5a;--na:#a9b4bf}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+main,footer{max-width:42rem;margin:auto;padding:1.5rem}
+img{width:72px;height:72px;object-fit:contain}
+h1{font-size:2.5rem;line-height:1.15;margin:.75rem 0}
+h2{font-size:1.25rem;margin:2.75rem 0 .75rem}
+p,dd{color:var(--mut)}
+a{color:var(--link)}
+.btn{display:inline-block;border:2px solid var(--link);border-radius:6px;padding:.55rem 1.1rem;font-weight:600;text-decoration:none}
+dl{margin:0}
+dl div{display:grid;grid-template-columns:11rem 1fr;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
+dt{font-weight:600}
+dd{margin:0}
+.pass{color:var(--pass)}.found{color:var(--found)}.warn{color:var(--warn)}.na{color:var(--na)}
+footer{font-size:.85rem;color:var(--mut);border-top:1px solid var(--line)}
+@media (max-width:32rem){dl div{grid-template-columns:1fr;gap:.15rem}}
+</style>
+</head>
+<body>
+<main>
+<img src="assets/cx-detector-mark.png" alt="CX Detector emblem">
+<h1>CX Detector</h1>
+<p>An Android root detection and device integrity inspection app. It reports what it observed, and what it could not verify.</p>
+<a class="btn" href="https://github.com/whoami1234-design/CX-Detector">View on GitHub</a>
+
+<h2>What it inspects</h2>
+<dl>
+<div><dt>Root environment</dt><dd>Indicators of root access and root-management tools.</dd></div>
+<div><dt>System configuration</dt><dd>Selected system properties and configuration signals.</dd></div>
+<div><dt>Boot integrity</dt><dd>Available bootloader and verified-boot indicators.</dd></div>
+<div><dt>Runtime environment</dt><dd>Indicators of runtime modification or injection frameworks.</dd></div>
+<div><dt>Device environment</dt><dd>Signs of unusual, custom or virtualized environments.</dd></div>
+</dl>
+
+<h2>How to read the results</h2>
+<dl>
+<div><dt class="pass">PASS</dt><dd>The check completed and its targeted indicator was not observed.</dd></div>
+<div><dt class="found">FOUND</dt><dd>The check identified its targeted indicator.</dd></div>
+<div><dt class="warn">WARNING</dt><dd>Potentially abnormal, needs further interpretation.</dd></div>
+<div><dt class="na">UNAVAILABLE</dt><dd>The check could not be completed in this environment.</dd></div>
+</dl>
+
+<h2>Limitations</h2>
+<p>Android restricts access to some system information, so coverage differs between Android versions, manufacturers and permissions. A PASS applies only to that check and does not prove the whole device is secure.</p>
+</main>
+<footer>CX Detector is an independent project, not affiliated with or endorsed by Google LLC. Android is a trademark of Google LLC.</footer>
+</body>
+</html>
