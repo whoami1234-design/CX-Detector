@@ -1,85 +1,126 @@
-CX Detector
+<div align="center">CX DETECTOR
 
-Advanced Android Security & Device Integrity Scanner
+ADVANCED ANDROID SECURITY ANALYSIS
 
-A multi-layer Android security inspection tool designed to analyze device environments, identify root-related indicators, inspect system modifications, and detect potential runtime integrity anomalies.
+Device Integrity · Root Analysis · Runtime Inspection
+
+A structured Android security inspection platform designed to identify system modifications, root-related indicators, and potential device integrity anomalies.
 
 Beyond Detection. Deeper Device Integrity.
 
----
+"Overview" (#overview) · "Capabilities" (#detection-capabilities) · "Architecture" (#inspection-architecture) · "Documentation" (#documentation)
+
+</div>---
 
 Overview
 
-CX Detector is an Android security analysis application developed to provide structured visibility into device integrity and system-level security indicators.
+CX Detector is an Android security inspection application focused on analyzing device environments through structured, multi-layer detection mechanisms.
 
-The application performs a series of security inspections across multiple detection categories, presenting findings through an organized and intuitive interface.
+Designed to provide deeper visibility into Android system configurations, CX Detector examines observable security indicators associated with root environments, system modifications, runtime frameworks, and device integrity.
 
-Its inspection approach focuses on identifying potentially modified environments, unusual system configurations, and indicators associated with runtime modification frameworks.
+The application combines organized inspection workflows with clear result classifications to make technical findings easier to understand.
 
 Detection Capabilities
 
-Category| Inspection
-Root Detection| Root management indicators and artifacts
-System Integrity| Build properties and system configuration
-Boot Integrity| Verified Boot and bootloader indicators
-Runtime Framework| Injection and modification framework indicators
+Security Domain| Description
+Root Environment| Root management indicators and artifacts
+System Integrity| System properties and configuration analysis
+Boot Integrity| Bootloader and Verified Boot indicators
+Runtime Inspection| Runtime modification framework indicators
 Environment Analysis| Unusual execution environments
 System Modification| Potential system-level modifications
-Device Security| Security-related configuration anomalies
+Security Assessment| Classification of inspection findings
+
+Inspection Architecture
+
+CX Detector follows a layered inspection approach.
+
+flowchart TD
+    A[Android Device] --> B[Inspection Engine]
+    B --> C[Root Environment]
+    B --> D[System Integrity]
+    B --> E[Runtime Environment]
+    B --> F[Device Configuration]
+
+    C --> G[Analysis & Classification]
+    D --> G
+    E --> G
+    F --> G
+
+    G --> H[Detection Results]
+    H --> I[Security Assessment]
 
 Core Features
 
-- Multi-layer security inspection.
-- Structured detection results.
+- Multi-layer device inspection.
 - Root environment analysis.
-- Runtime framework inspection.
 - System integrity assessment.
-- Organized detection details.
-- Clean and professional user interface.
-- Light and dark appearance support.
+- Runtime framework inspection.
+- Structured detection reporting.
+- Detailed inspection results.
+- Clean and responsive interface.
+- Light and dark appearance modes.
 
-Detection Results
+Result Classification
 
-CX Detector organizes inspection findings into clear classifications to make security analysis easier to understand.
+Status| Meaning
+PASS| No targeted indicator identified
+FOUND| A targeted indicator was detected
+WARNING| Potential anomaly or inconclusive finding
+UNAVAILABLE| Inspection unavailable in the current environment
 
-- PASS — Inspection completed without identifying the targeted indicator.
-- FOUND — A targeted indicator was identified.
-- WARNING — An inspection produced an inconclusive or potentially abnormal result.
-- UNAVAILABLE — The inspection could not be performed in the current environment.
-
-Design Philosophy
-
-CX Detector follows three primary engineering principles:
+Engineering Principles
 
 Precision
 
-Structured inspection with clearly defined detection categories.
+Structured inspection mechanisms with clearly defined detection categories.
 
 Transparency
 
-Detection findings are presented with understandable classifications and inspection details.
+Findings are presented through understandable classifications and detailed inspection information.
 
 Performance
 
-A lightweight interface designed to provide a responsive inspection experience.
+A lightweight inspection experience designed for responsive operation.
 
-Platform
+Reliability
 
-- Platform: Android
-- Primary Language: Kotlin
-- Architecture: Android Native
-- Interface: Material-inspired UI
+Consistent inspection workflows and clearly communicated limitations.
+
+Technology Stack
+
+Component| Technology
+Platform| Android
+Language| Kotlin
+Architecture| Native Android
+Interface| Android UI
+Inspection| Multi-layer Analysis
+
+Documentation
+
+Technical documentation and additional project information will be maintained within this repository.
 
 Disclaimer
 
-CX Detector is intended for device security inspection and research purposes.
+CX Detector is an independent Android security inspection project.
 
-Detection results are based on observable indicators and available inspection methods. No individual detection result should be considered definitive proof of device compromise or complete device security.
+It is not affiliated with, endorsed by, or officially associated with Google LLC or the Android Open Source Project.
 
-Development
+Detection results are based on observable indicators and available inspection methods. They should not be interpreted as absolute proof of device compromise or complete device security.
 
-CX Detector is continuously developed with a focus on improving detection coverage, inspection reliability, and overall application quality.
+References
 
-License
+- "Android Security Overview" (https://source.android.com/docs/security/overview)
+- "Android Security Features" (https://source.android.com/docs/security/features)
+- "Google Play Integrity API" (https://developer.android.com/google/play/integrity)
+- "Android Security Best Practices" (https://developer.android.com/privacy-and-security/security-tips)
 
-See the repository license for applicable usage and distribution terms.
+---
+
+<div align="center">CX DETECTOR
+
+Advanced Device Integrity Analysis
+
+Built for deeper Android security visibility.
+
+</div>
