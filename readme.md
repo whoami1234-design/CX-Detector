@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="assets/cx-detector-mark.png" alt="CX Detector emblem" width="116">
+
+<br>
+
 <img src="assets/cx-detector-banner.svg" alt="CX Detector — Android Security Inspection" width="100%">
 
 <br>
